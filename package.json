@@ -1,0 +1,16 @@
+{
+  "name": "sinav-kampi-otomasyon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sinav Kampi egitimlerini, dokumanlarini ve video oynatma linklerini toplamak icin Playwright otomasyonu",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js",
+    "validate-output": "node scripts/validate-output.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.53.0"
+  }
+}
